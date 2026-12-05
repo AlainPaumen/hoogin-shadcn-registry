@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "data-table-cells",
   "title": "Data Table Cells",
-  "description": "Cell components for displaying typed values (text, email, date, currency) in data tables.",
+  "description": "Ready-made data-table cell renderers for typed values (text, email, date, currency, badge, checkbox, row actions) plus formatters. Use with `@hoogin/data-table` column defs.",
   "dependencies": [
     "lucide-react"
   ],

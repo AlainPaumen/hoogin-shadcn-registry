@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "signin-page",
   "title": "Signin Page",
-  "description": "A centered signin page with a logo, card, and a TanStack Form powered signin form.",
+  "description": "Centered sign-in page block (logo, card, TanStack Form with email + password). Built on `@hoogin/form-fields`; wire `onSubmit` to your auth backend.",
   "dependencies": [
     "zod"
   ],

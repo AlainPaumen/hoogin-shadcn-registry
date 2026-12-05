@@ -22,7 +22,7 @@ export const registryItems: RegistryItem[] = [
     "name": "spinner",
     "type": "registry:ui",
     "title": "Spinner",
-    "description": "A lightweight loading spinner with no runtime dependencies.",
+    "description": "Small inline SVG loading spinner with no dependencies. Use for pending/loading states inside buttons or content.",
     "files": [
       {
         "path": "spinner.tsx",
@@ -35,7 +35,7 @@ export const registryItems: RegistryItem[] = [
     "name": "sidebar",
     "type": "registry:ui",
     "title": "Sidebar",
-    "description": "A collapsible sidebar that persists its state in localStorage.",
+    "description": "Composable collapsible sidebar primitives (SidebarProvider, Sidebar, menus, groups, rail) with persisted open/closed state. Low-level building block; for a ready-made app shell use `sidebar-layout`.",
     "registryDependencies": [
       "button",
       "input",
@@ -68,7 +68,7 @@ export const registryItems: RegistryItem[] = [
     "name": "app-sidebar",
     "type": "registry:ui",
     "title": "App Sidebar",
-    "description": "A config-driven application sidebar with main navigation, projects, secondary links, and a user menu.",
+    "description": "Ready-made, config-driven application sidebar built on `@hoogin/sidebar` (main nav, projects, secondary links, user menu from an `AppSidebarConfig`). Use when you want a full sidebar from config instead of composing sidebar primitives.",
     "registryDependencies": [
       "@hoogin/sidebar",
       "avatar",
@@ -123,7 +123,7 @@ export const registryItems: RegistryItem[] = [
     "name": "subject-switcher",
     "type": "registry:ui",
     "title": "Subject Switcher",
-    "description": "A switcher for the current subject, styled like the sidebar brand: title on the first line, selected subject below, with a searchable dropdown to switch.",
+    "description": "Sidebar-header control to switch the active subject (e.g. tenant/workspace/project): title + current selection + searchable dropdown. Built for the sidebar brand area, not a generic form select.",
     "dependencies": [
       "lucide-react"
     ],
@@ -155,7 +155,7 @@ export const registryItems: RegistryItem[] = [
     "name": "auth-provider",
     "type": "registry:ui",
     "title": "Auth Provider",
-    "description": "An authentication provider for TrailBase with persisted sessions and sign in, sign up, and sign out helpers.",
+    "description": "TrailBase authentication context (`AuthProvider` + `useAuth`) with persisted session state and `signIn`/`signUp`/`signOut`. Use for TrailBase-backed apps; not a generic auth abstraction.",
     "dependencies": [
       "trailbase"
     ],
@@ -171,7 +171,7 @@ export const registryItems: RegistryItem[] = [
     "name": "theme-provider",
     "type": "registry:ui",
     "title": "Theme Provider",
-    "description": "A theme provider with system detection, storage sync, and a keyboard shortcut.",
+    "description": "Theme context (`ThemeProvider` + `useTheme`) for light/dark/system mode with localStorage sync and a keyboard shortcut. Required by `theme-toggle`.",
     "files": [
       {
         "path": "theme/theme-provider.tsx",
@@ -184,7 +184,7 @@ export const registryItems: RegistryItem[] = [
     "name": "theme-toggle",
     "type": "registry:ui",
     "title": "Theme Toggle",
-    "description": "A dark/light mode toggle button that uses the theme provider.",
+    "description": "Button that toggles light/dark theme via `@hoogin/theme-provider`. Requires `ThemeProvider` in the tree.",
     "registryDependencies": [
       "button",
       "@hoogin/theme-provider",
@@ -212,7 +212,7 @@ export const registryItems: RegistryItem[] = [
     "name": "locale-toggle",
     "type": "registry:ui",
     "title": "Locale Toggle",
-    "description": "A language switcher dropdown for Paraglide JS locales.",
+    "description": "Dropdown button that switches the active Paraglide JS locale. Use with the `@hoogin/i18n` / Paraglide setup; not for non-Paraglide i18n.",
     "registryDependencies": [
       "button",
       "dropdown-menu"
@@ -229,7 +229,7 @@ export const registryItems: RegistryItem[] = [
     "name": "data-table",
     "type": "registry:ui",
     "title": "Data Table",
-    "description": "A sortable, paginated, selectable data table built on TanStack Table. Ships the hgn-building-data-tables agent skill.",
+    "description": "Full data table (TanStack Table v9) with sorting, global search, faceted filters, column visibility, pagination, and row selection. Bundles `data-table-cells`, `data-table-view-options`, and `data-table-faceted-filter`. Use for record lists; for a CRUD page with a create/edit sheet use `admin-page`. Ships the hgn-building-data-tables agent skill.",
     "dependencies": [
       "@tanstack/react-table",
       "lucide-react"
@@ -313,7 +313,7 @@ export const registryItems: RegistryItem[] = [
     "name": "data-table-cells",
     "type": "registry:ui",
     "title": "Data Table Cells",
-    "description": "Cell components for displaying typed values (text, email, date, currency) in data tables.",
+    "description": "Ready-made data-table cell renderers for typed values (text, email, date, currency, badge, checkbox, row actions) plus formatters. Use with `@hoogin/data-table` column defs.",
     "dependencies": [
       "lucide-react"
     ],
@@ -385,7 +385,7 @@ export const registryItems: RegistryItem[] = [
     "name": "data-table-view-options",
     "type": "registry:ui",
     "title": "Data Table View Options",
-    "description": "A dropdown menu to toggle column visibility for a data table.",
+    "description": "\"Columns\" dropdown to show/hide data-table columns. Already bundled by `@hoogin/data-table`; add separately only when building a custom toolbar.",
     "dependencies": [
       "@tanstack/react-table",
       "lucide-react"
@@ -417,7 +417,7 @@ export const registryItems: RegistryItem[] = [
     "name": "data-table-faceted-filter",
     "type": "registry:ui",
     "title": "Data Table Faceted Filter",
-    "description": "A faceted filter for data tables with searchable options, checkbox multi-select, and a clear action.",
+    "description": "Faceted multi-select column filter for data tables (searchable options, counts, clear). Already bundled by `@hoogin/data-table`; add separately only when building a custom toolbar.",
     "dependencies": [
       "lucide-react"
     ],
@@ -452,7 +452,7 @@ export const registryItems: RegistryItem[] = [
     "name": "form-fields",
     "type": "registry:ui",
     "title": "Form Fields",
-    "description": "Form layout and field components for TanStack Form with zod validation. Ships the hgn-building-forms agent skill.",
+    "description": "Form layout (`Form`/`FormBody`/`FormFooter`/`FormError`) and typed TanStack Form field components with zod validation (text, email, number, currency, date, time, password, strong-password, checkbox, select, textarea). Use for TanStack Form + zod; not for React Hook Form. Ships the hgn-building-forms agent skill.",
     "dependencies": [
       "@tanstack/react-form",
       "date-fns",
@@ -582,7 +582,7 @@ export const registryItems: RegistryItem[] = [
     "name": "sidebar-layout",
     "type": "registry:block",
     "title": "Sidebar Layout",
-    "description": "A full application layout with a collapsible sidebar, header, and content area.",
+    "description": "Ready-made app shell block: collapsible sidebar + header (with theme toggle slot) + content area, wired with `SidebarProvider`. Use as a page layout; pair with `@hoogin/app-sidebar` for config-driven navigation.",
     "registryDependencies": [
       "@hoogin/sidebar",
       "@hoogin/app-sidebar",
@@ -602,7 +602,7 @@ export const registryItems: RegistryItem[] = [
     "name": "admin-page",
     "type": "registry:block",
     "title": "Admin Page",
-    "description": "A generic CRUD admin page built on the data table with a sheet-based create, detail, edit, and delete workflow. Ships the hgn-building-admin-pages agent skill.",
+    "description": "CRUD admin page block: data table plus a side sheet for create/view/edit/delete of a record. Built on `@hoogin/data-table`. Use for standard entity management pages. Ships the hgn-building-admin-pages agent skill.",
     "dependencies": [
       "zod"
     ],
@@ -650,7 +650,7 @@ export const registryItems: RegistryItem[] = [
     "name": "signup-page",
     "type": "registry:block",
     "title": "Signup Page",
-    "description": "A centered signup page with a logo, card, and a TanStack Form powered signup form with a strong password field.",
+    "description": "Centered sign-up page block (logo, card, TanStack Form with email + strong-password field). Built on `@hoogin/form-fields`; wire `onSubmit` to your auth backend.",
     "dependencies": [
       "zod"
     ],
@@ -687,7 +687,7 @@ export const registryItems: RegistryItem[] = [
     "name": "signin-page",
     "type": "registry:block",
     "title": "Signin Page",
-    "description": "A centered signin page with a logo, card, and a TanStack Form powered signin form.",
+    "description": "Centered sign-in page block (logo, card, TanStack Form with email + password). Built on `@hoogin/form-fields`; wire `onSubmit` to your auth backend.",
     "dependencies": [
       "zod"
     ],
@@ -724,7 +724,7 @@ export const registryItems: RegistryItem[] = [
     "name": "i18n",
     "type": "registry:lib",
     "title": "I18n",
-    "description": "Paraglide JS setup for translated registry components: a Vite plugin that merges per-component message bundles into the Paraglide project, a standalone merge script, and locale-aware date, number, and currency formatters. Ships the hgn-internationalizing-apps agent skill.",
+    "description": "Paraglide JS i18n infrastructure for `@hoogin` components: Vite plugin + merge script to combine per-component message bundles, plus locale-aware date/number/currency formatters. Required by translated `@hoogin` components; not a UI component. Ships the hgn-internationalizing-apps agent skill.",
     "dependencies": [
       "@inlang/paraglide-js"
     ],

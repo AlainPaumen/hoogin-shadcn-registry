@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "admin-page",
   "title": "Admin Page",
-  "description": "A generic CRUD admin page built on the data table with a sheet-based create, detail, edit, and delete workflow. Ships the hgn-building-admin-pages agent skill.",
+  "description": "CRUD admin page block: data table plus a side sheet for create/view/edit/delete of a record. Built on `@hoogin/data-table`. Use for standard entity management pages. Ships the hgn-building-admin-pages agent skill.",
   "dependencies": [
     "zod"
   ],

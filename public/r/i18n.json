@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "i18n",
   "title": "I18n",
-  "description": "Paraglide JS setup for translated registry components: a Vite plugin that merges per-component message bundles into the Paraglide project, a standalone merge script, and locale-aware date, number, and currency formatters. Ships the hgn-internationalizing-apps agent skill.",
+  "description": "Paraglide JS i18n infrastructure for `@hoogin` components: Vite plugin + merge script to combine per-component message bundles, plus locale-aware date/number/currency formatters. Required by translated `@hoogin` components; not a UI component. Ships the hgn-internationalizing-apps agent skill.",
   "dependencies": [
     "@inlang/paraglide-js"
   ],

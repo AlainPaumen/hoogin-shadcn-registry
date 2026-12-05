@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "locale-toggle",
   "title": "Locale Toggle",
-  "description": "A language switcher dropdown for Paraglide JS locales.",
+  "description": "Dropdown button that switches the active Paraglide JS locale. Use with the `@hoogin/i18n` / Paraglide setup; not for non-Paraglide i18n.",
   "registryDependencies": [
     "button",
     "dropdown-menu"

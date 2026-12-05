@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "theme-provider",
   "title": "Theme Provider",
-  "description": "A theme provider with system detection, storage sync, and a keyboard shortcut.",
+  "description": "Theme context (`ThemeProvider` + `useTheme`) for light/dark/system mode with localStorage sync and a keyboard shortcut. Required by `theme-toggle`.",
   "files": [
     {
       "path": "registry/ui/theme/theme-provider.tsx",

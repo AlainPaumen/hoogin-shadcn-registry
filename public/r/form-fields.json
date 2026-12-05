@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "form-fields",
   "title": "Form Fields",
-  "description": "Form layout and field components for TanStack Form with zod validation. Ships the hgn-building-forms agent skill.",
+  "description": "Form layout (`Form`/`FormBody`/`FormFooter`/`FormError`) and typed TanStack Form field components with zod validation (text, email, number, currency, date, time, password, strong-password, checkbox, select, textarea). Use for TanStack Form + zod; not for React Hook Form. Ships the hgn-building-forms agent skill.",
   "dependencies": [
     "@tanstack/react-form",
     "date-fns",

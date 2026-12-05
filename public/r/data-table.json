@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "data-table",
   "title": "Data Table",
-  "description": "A sortable, paginated, selectable data table built on TanStack Table. Ships the hgn-building-data-tables agent skill.",
+  "description": "Full data table (TanStack Table v9) with sorting, global search, faceted filters, column visibility, pagination, and row selection. Bundles `data-table-cells`, `data-table-view-options`, and `data-table-faceted-filter`. Use for record lists; for a CRUD page with a create/edit sheet use `admin-page`. Ships the hgn-building-data-tables agent skill.",
   "dependencies": [
     "@tanstack/react-table",
     "lucide-react"

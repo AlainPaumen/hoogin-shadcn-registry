@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "auth-provider",
   "title": "Auth Provider",
-  "description": "An authentication provider for TrailBase with persisted sessions and sign in, sign up, and sign out helpers.",
+  "description": "TrailBase authentication context (`AuthProvider` + `useAuth`) with persisted session state and `signIn`/`signUp`/`signOut`. Use for TrailBase-backed apps; not a generic auth abstraction.",
   "dependencies": [
     "trailbase"
   ],

@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "theme-toggle",
   "title": "Theme Toggle",
-  "description": "A dark/light mode toggle button that uses the theme provider.",
+  "description": "Button that toggles light/dark theme via `@hoogin/theme-provider`. Requires `ThemeProvider` in the tree.",
   "registryDependencies": [
     "button",
     "@hoogin/theme-provider",

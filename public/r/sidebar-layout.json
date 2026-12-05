@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "sidebar-layout",
   "title": "Sidebar Layout",
-  "description": "A full application layout with a collapsible sidebar, header, and content area.",
+  "description": "Ready-made app shell block: collapsible sidebar + header (with theme toggle slot) + content area, wired with `SidebarProvider`. Use as a page layout; pair with `@hoogin/app-sidebar` for config-driven navigation.",
   "registryDependencies": [
     "@hoogin/sidebar",
     "@hoogin/app-sidebar",

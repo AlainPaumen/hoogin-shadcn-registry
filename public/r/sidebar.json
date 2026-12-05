@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "sidebar",
   "title": "Sidebar",
-  "description": "A collapsible sidebar that persists its state in localStorage.",
+  "description": "Composable collapsible sidebar primitives (SidebarProvider, Sidebar, menus, groups, rail) with persisted open/closed state. Low-level building block; for a ready-made app shell use `sidebar-layout`.",
   "registryDependencies": [
     "button",
     "input",

@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "subject-switcher",
   "title": "Subject Switcher",
-  "description": "A switcher for the current subject, styled like the sidebar brand: title on the first line, selected subject below, with a searchable dropdown to switch.",
+  "description": "Sidebar-header control to switch the active subject (e.g. tenant/workspace/project): title + current selection + searchable dropdown. Built for the sidebar brand area, not a generic form select.",
   "dependencies": [
     "lucide-react"
   ],

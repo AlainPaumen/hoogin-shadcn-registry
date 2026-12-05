@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "spinner",
   "title": "Spinner",
-  "description": "A lightweight loading spinner with no runtime dependencies.",
+  "description": "Small inline SVG loading spinner with no dependencies. Use for pending/loading states inside buttons or content.",
   "files": [
     {
       "path": "registry/ui/spinner.tsx",

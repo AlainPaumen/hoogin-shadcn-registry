@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "data-table-faceted-filter",
   "title": "Data Table Faceted Filter",
-  "description": "A faceted filter for data tables with searchable options, checkbox multi-select, and a clear action.",
+  "description": "Faceted multi-select column filter for data tables (searchable options, counts, clear). Already bundled by `@hoogin/data-table`; add separately only when building a custom toolbar.",
   "dependencies": [
     "lucide-react"
   ],

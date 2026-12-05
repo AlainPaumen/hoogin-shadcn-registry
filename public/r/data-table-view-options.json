@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "data-table-view-options",
   "title": "Data Table View Options",
-  "description": "A dropdown menu to toggle column visibility for a data table.",
+  "description": "\"Columns\" dropdown to show/hide data-table columns. Already bundled by `@hoogin/data-table`; add separately only when building a custom toolbar.",
   "dependencies": [
     "@tanstack/react-table",
     "lucide-react"

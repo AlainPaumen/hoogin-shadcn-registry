@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "app-sidebar",
   "title": "App Sidebar",
-  "description": "A config-driven application sidebar with main navigation, projects, secondary links, and a user menu.",
+  "description": "Ready-made, config-driven application sidebar built on `@hoogin/sidebar` (main nav, projects, secondary links, user menu from an `AppSidebarConfig`). Use when you want a full sidebar from config instead of composing sidebar primitives.",
   "registryDependencies": [
     "@hoogin/sidebar",
     "avatar",
