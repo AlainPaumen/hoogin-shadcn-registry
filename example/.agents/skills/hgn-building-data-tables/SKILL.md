@@ -2,6 +2,8 @@
 name: hgn-building-data-tables
 description: Builds record tables with the @hoogin DataTable (TanStack Table v9) — column definitions, cells, search, facet filters, sorting, pagination, row selection and bulk actions. Use when showing records in a table, adding or changing columns, cells, filters or selection, or when code touches DataTableColumnDef, DataTable or a *Cell component. For create/edit/delete pages on top of a table, use hgn-building-admin-pages.
 user-invocable: true
+metadata:
+  origin: "@hoogin"
 ---
 
 # Building data tables

@@ -2,6 +2,8 @@
 name: hgn-internationalizing-apps
 description: Translates @hoogin apps with Paraglide JS and the @hoogin/i18n item — typed m.*() messages, per-component message bundles merged into the app, locale switching, locale-aware date/number/currency formatting. Use when adding or changing user-facing text, adding or switching a language, overriding a @hoogin component's wording, formatting values by locale, setting up i18n, or debugging text in the wrong language.
 user-invocable: true
+metadata:
+  origin: "@hoogin"
 ---
 
 # Internationalizing apps

@@ -2,6 +2,8 @@
 name: hgn-building-forms
 description: Builds forms with the @hoogin form components (TanStack Form v1, zod v4) — typed Form*Field controls, field-level zod validation, translated messages, server errors. Use when building or changing a form, a form field or form validation (sign-in, settings, create/edit entity forms), or when code touches useForm, Form/FormBody/FormFooter/FormError or a Form*Field. For forms inside AdminPage, also use hgn-building-admin-pages.
 user-invocable: true
+metadata:
+  origin: "@hoogin"
 ---
 
 # Building forms

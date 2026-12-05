@@ -2,6 +2,8 @@
 name: hgn-translating-components
 description: Makes @hoogin registry components translatable — per-locale message bundles for every configured locale, registry.json entries, type-safe m.*() calls, plurals, and the English hidden in shadcn primitives. Use when authoring or shipping a translatable component inside the hoogin registry repo, adding a locale to the registry, or when a component still has hardcoded English.
 user-invocable: true
+metadata:
+  origin: "@hoogin"
 ---
 
 # Translating components

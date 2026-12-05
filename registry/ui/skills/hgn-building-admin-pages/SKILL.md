@@ -2,6 +2,8 @@
 name: hgn-building-admin-pages
 description: Builds CRUD admin pages with the @hoogin AdminPage block — a record table plus a side sheet to create, view, edit and delete — and the entity forms it renders (EntityFormProps). Use when adding or changing an admin/management page for an entity, or when code touches AdminPage or EntityFormProps. Columns follow hgn-building-data-tables; fields and validation follow hgn-building-forms.
 user-invocable: true
+metadata:
+  origin: "@hoogin"
 ---
 
 # Building admin pages

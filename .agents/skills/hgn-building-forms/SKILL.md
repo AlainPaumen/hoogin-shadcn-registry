@@ -1,1 +1,1 @@
-../../../example/.opencode/skills/hgn-building-forms/SKILL.md
+../../../example/.agents/skills/hgn-building-forms/SKILL.md
