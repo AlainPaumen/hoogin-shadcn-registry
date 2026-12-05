@@ -1,3 +1,4 @@
+// @hoogin/i18n — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import { getLocale } from "@/paraglide/runtime"
 
 export const formatDate = (d: Date, opts?: Intl.DateTimeFormatOptions) =>

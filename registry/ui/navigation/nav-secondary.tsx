@@ -1,3 +1,4 @@
+// @hoogin/app-sidebar — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import * as React from "react"
 
 import {

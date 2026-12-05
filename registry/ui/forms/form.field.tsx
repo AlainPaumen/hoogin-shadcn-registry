@@ -1,3 +1,4 @@
+// @hoogin/form-fields — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import type { ReactNode } from "react"
 import {
   type DeepKeys,

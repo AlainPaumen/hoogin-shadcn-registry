@@ -1,3 +1,4 @@
+// @hoogin/data-table-cells — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import type { VariantProps } from 'class-variance-authority';
 import { Badge, badgeVariants } from '@/components/ui/badge';
 

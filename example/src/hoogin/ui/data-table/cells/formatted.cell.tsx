@@ -1,3 +1,4 @@
+// @hoogin/data-table-cells — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 interface FormattedCellProps<T extends React.ReactNode> {
     value: T;
     format?: (value: T) => React.ReactNode;

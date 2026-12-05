@@ -15,49 +15,49 @@
   "files": [
     {
       "path": "registry/ui/data-table/cells/formatted.cell.tsx",
-      "content": "interface FormattedCellProps<T extends React.ReactNode> {\n    value: T;\n    format?: (value: T) => React.ReactNode;\n    align?: 'left' | 'right' | 'center';\n}\n\nexport function FormattedCell<T extends React.ReactNode>({\n    value,\n    format,\n    align = 'left'\n}: FormattedCellProps<T>) {\n    const alignmentClass = align === 'right' ? 'text-right' : align === 'center' ? 'text-center' : 'text-left';\n\n    return (\n        <div className={alignmentClass}>\n            <p className=\"text-muted-foreground text-sm font-light\">\n                {format ? format(value) : value}\n            </p>\n        </div>\n    );\n}",
+      "content": "// @hoogin/data-table-cells — do not edit; to change it, fork it (see the shadcn-hoogin skill)\ninterface FormattedCellProps<T extends React.ReactNode> {\n    value: T;\n    format?: (value: T) => React.ReactNode;\n    align?: 'left' | 'right' | 'center';\n}\n\nexport function FormattedCell<T extends React.ReactNode>({\n    value,\n    format,\n    align = 'left'\n}: FormattedCellProps<T>) {\n    const alignmentClass = align === 'right' ? 'text-right' : align === 'center' ? 'text-center' : 'text-left';\n\n    return (\n        <div className={alignmentClass}>\n            <p className=\"text-muted-foreground text-sm font-light\">\n                {format ? format(value) : value}\n            </p>\n        </div>\n    );\n}",
       "type": "registry:ui",
       "target": "hoogin/ui/data-table/cells/formatted.cell.tsx"
     },
     {
       "path": "registry/ui/data-table/cells/text.cell.tsx",
-      "content": "import { FormattedCell } from \"./formatted.cell\";\n\nexport function TextCell({ value }: { value: string }) {\n    return <FormattedCell value={value} align=\"left\" />\n}",
+      "content": "// @hoogin/data-table-cells — do not edit; to change it, fork it (see the shadcn-hoogin skill)\nimport { FormattedCell } from \"./formatted.cell\";\n\nexport function TextCell({ value }: { value: string }) {\n    return <FormattedCell value={value} align=\"left\" />\n}",
       "type": "registry:ui",
       "target": "hoogin/ui/data-table/cells/text.cell.tsx"
     },
     {
       "path": "registry/ui/data-table/cells/email.cell.tsx",
-      "content": "import { FormattedCell } from \"./formatted.cell\";\n\nexport function EmailCell({ value }: { value: string }) {\n    return <FormattedCell value={value} align=\"left\" />\n}\n",
+      "content": "// @hoogin/data-table-cells — do not edit; to change it, fork it (see the shadcn-hoogin skill)\nimport { FormattedCell } from \"./formatted.cell\";\n\nexport function EmailCell({ value }: { value: string }) {\n    return <FormattedCell value={value} align=\"left\" />\n}\n",
       "type": "registry:ui",
       "target": "hoogin/ui/data-table/cells/email.cell.tsx"
     },
     {
       "path": "registry/ui/data-table/cells/date.cell.tsx",
-      "content": "import { FormattedCell } from \"./formatted.cell\";\nimport { dateFormatter } from \"./formatters.utils\";\n\nexport function DateCell({ value }: { value: string }) {\n    return <FormattedCell value={value} align=\"left\" format={(value) => dateFormatter(value)} />\n}   ",
+      "content": "// @hoogin/data-table-cells — do not edit; to change it, fork it (see the shadcn-hoogin skill)\nimport { FormattedCell } from \"./formatted.cell\";\nimport { dateFormatter } from \"./formatters.utils\";\n\nexport function DateCell({ value }: { value: string }) {\n    return <FormattedCell value={value} align=\"left\" format={(value) => dateFormatter(value)} />\n}   ",
       "type": "registry:ui",
       "target": "hoogin/ui/data-table/cells/date.cell.tsx"
     },
     {
       "path": "registry/ui/data-table/cells/currency.cell.tsx",
-      "content": "import { FormattedCell } from \"./formatted.cell\";\nimport { currencyFormatter } from \"./formatters.utils\";\n\nexport function CurrencyCell({ value }: { value: number }) {\n    return <FormattedCell value={value} align=\"right\" format={(value) => currencyFormatter(value)} />\n}\n",
+      "content": "// @hoogin/data-table-cells — do not edit; to change it, fork it (see the shadcn-hoogin skill)\nimport { FormattedCell } from \"./formatted.cell\";\nimport { currencyFormatter } from \"./formatters.utils\";\n\nexport function CurrencyCell({ value }: { value: number }) {\n    return <FormattedCell value={value} align=\"right\" format={(value) => currencyFormatter(value)} />\n}\n",
       "type": "registry:ui",
       "target": "hoogin/ui/data-table/cells/currency.cell.tsx"
     },
     {
       "path": "registry/ui/data-table/cells/checkbox.cell.tsx",
-      "content": "import { FormattedCell } from \"./formatted.cell\";\nimport { checkBoxFormatter } from \"./formatters.utils\";\n\nexport function CheckboxCell({ value }: { value?: boolean }) {\n    return <FormattedCell value={value} align=\"center\" format={(value) => checkBoxFormatter(value)} />\n}\n",
+      "content": "// @hoogin/data-table-cells — do not edit; to change it, fork it (see the shadcn-hoogin skill)\nimport { FormattedCell } from \"./formatted.cell\";\nimport { checkBoxFormatter } from \"./formatters.utils\";\n\nexport function CheckboxCell({ value }: { value?: boolean }) {\n    return <FormattedCell value={value} align=\"center\" format={(value) => checkBoxFormatter(value)} />\n}\n",
       "type": "registry:ui",
       "target": "hoogin/ui/data-table/cells/checkbox.cell.tsx"
     },
     {
       "path": "registry/ui/data-table/cells/badge.cell.tsx",
-      "content": "import type { VariantProps } from 'class-variance-authority';\nimport { Badge, badgeVariants } from '@/components/ui/badge';\n\ntype BadgeVariant = VariantProps<typeof badgeVariants>['variant'];\n\ntype BadgeCellProps = {\n    value: string;\n    label?: string;\n    labelByValue?: Record<string, string>;\n    variant?: BadgeVariant;\n    variantByValue?: Record<string, BadgeVariant>;\n};\n\nexport function BadgeCell({ value, label, labelByValue, variant = 'secondary', variantByValue }: BadgeCellProps) {\n    return <Badge variant={variantByValue?.[value] ?? variant}>{labelByValue?.[value] ?? label ?? value}</Badge>;\n}\n",
+      "content": "// @hoogin/data-table-cells — do not edit; to change it, fork it (see the shadcn-hoogin skill)\nimport type { VariantProps } from 'class-variance-authority';\nimport { Badge, badgeVariants } from '@/components/ui/badge';\n\ntype BadgeVariant = VariantProps<typeof badgeVariants>['variant'];\n\ntype BadgeCellProps = {\n    value: string;\n    label?: string;\n    labelByValue?: Record<string, string>;\n    variant?: BadgeVariant;\n    variantByValue?: Record<string, BadgeVariant>;\n};\n\nexport function BadgeCell({ value, label, labelByValue, variant = 'secondary', variantByValue }: BadgeCellProps) {\n    return <Badge variant={variantByValue?.[value] ?? variant}>{labelByValue?.[value] ?? label ?? value}</Badge>;\n}\n",
       "type": "registry:ui",
       "target": "hoogin/ui/data-table/cells/badge.cell.tsx"
     },
     {
       "path": "registry/ui/data-table/cells/action.cell.tsx",
-      "content": "import { MoreHorizontalIcon, EyeIcon, PencilIcon, Trash2Icon } from \"lucide-react\"\nimport { Button } from \"@/components/ui/button\"\nimport {\n  DropdownMenu,\n  DropdownMenuContent,\n  DropdownMenuGroup,\n  DropdownMenuItem,\n  DropdownMenuSeparator,\n  DropdownMenuTrigger,\n} from \"@/components/ui/dropdown-menu\"\nimport { m } from \"@/paraglide/messages.js\"\n\ntype ActionCellProps = {\n  onDetail?: () => void\n  onEdit?: () => void\n  onDelete?: () => void\n}\n\nexport function ActionCell({ onDetail, onEdit, onDelete }: ActionCellProps) {\n  return (\n    <DropdownMenu modal={false}>\n      <DropdownMenuTrigger render={<Button variant=\"ghost\" size=\"icon\" />}>\n        <MoreHorizontalIcon />\n        <span className=\"sr-only\">{m.actionCell_openMenu()}</span>\n      </DropdownMenuTrigger>\n      <DropdownMenuContent align=\"end\" className=\"w-40\">\n        <DropdownMenuGroup>\n          <DropdownMenuItem className=\"justify-between\" onClick={onDetail}>\n            {m.actionCell_detail()}\n            <EyeIcon className=\"text-muted-foreground\" />\n          </DropdownMenuItem>\n          <DropdownMenuItem className=\"justify-between\" onClick={onEdit}>\n            {m.actionCell_edit()}\n            <PencilIcon className=\"text-muted-foreground\" />\n          </DropdownMenuItem>\n        </DropdownMenuGroup>\n        <DropdownMenuSeparator />\n        <DropdownMenuGroup>\n          <DropdownMenuItem\n            variant=\"destructive\"\n            className=\"justify-between\"\n            onClick={onDelete}\n          >\n            {m.actionCell_delete()}\n            <Trash2Icon />\n          </DropdownMenuItem>\n        </DropdownMenuGroup>\n      </DropdownMenuContent>\n    </DropdownMenu>\n  )\n}\n",
+      "content": "// @hoogin/data-table-cells — do not edit; to change it, fork it (see the shadcn-hoogin skill)\nimport { MoreHorizontalIcon, EyeIcon, PencilIcon, Trash2Icon } from \"lucide-react\"\nimport { Button } from \"@/components/ui/button\"\nimport {\n  DropdownMenu,\n  DropdownMenuContent,\n  DropdownMenuGroup,\n  DropdownMenuItem,\n  DropdownMenuSeparator,\n  DropdownMenuTrigger,\n} from \"@/components/ui/dropdown-menu\"\nimport { m } from \"@/paraglide/messages.js\"\n\ntype ActionCellProps = {\n  onDetail?: () => void\n  onEdit?: () => void\n  onDelete?: () => void\n}\n\nexport function ActionCell({ onDetail, onEdit, onDelete }: ActionCellProps) {\n  return (\n    <DropdownMenu modal={false}>\n      <DropdownMenuTrigger render={<Button variant=\"ghost\" size=\"icon\" />}>\n        <MoreHorizontalIcon />\n        <span className=\"sr-only\">{m.actionCell_openMenu()}</span>\n      </DropdownMenuTrigger>\n      <DropdownMenuContent align=\"end\" className=\"w-40\">\n        <DropdownMenuGroup>\n          <DropdownMenuItem className=\"justify-between\" onClick={onDetail}>\n            {m.actionCell_detail()}\n            <EyeIcon className=\"text-muted-foreground\" />\n          </DropdownMenuItem>\n          <DropdownMenuItem className=\"justify-between\" onClick={onEdit}>\n            {m.actionCell_edit()}\n            <PencilIcon className=\"text-muted-foreground\" />\n          </DropdownMenuItem>\n        </DropdownMenuGroup>\n        <DropdownMenuSeparator />\n        <DropdownMenuGroup>\n          <DropdownMenuItem\n            variant=\"destructive\"\n            className=\"justify-between\"\n            onClick={onDelete}\n          >\n            {m.actionCell_delete()}\n            <Trash2Icon />\n          </DropdownMenuItem>\n        </DropdownMenuGroup>\n      </DropdownMenuContent>\n    </DropdownMenu>\n  )\n}\n",
       "type": "registry:ui",
       "target": "hoogin/ui/data-table/cells/action.cell.tsx"
     },

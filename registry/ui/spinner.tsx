@@ -1,3 +1,4 @@
+// @hoogin/spinner — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import type { ComponentProps } from "react"
 import { cn } from "@/lib/utils"
 

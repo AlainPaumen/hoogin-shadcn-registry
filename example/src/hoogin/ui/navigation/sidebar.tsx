@@ -1,3 +1,4 @@
+// @hoogin/sidebar — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import * as React from "react"
 import { mergeProps } from "@base-ui/react/merge-props"
 import { useRender } from "@base-ui/react/use-render"

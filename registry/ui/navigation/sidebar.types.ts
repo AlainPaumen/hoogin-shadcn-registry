@@ -1,3 +1,4 @@
+// @hoogin/app-sidebar — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import { type LucideIcon } from "lucide-react"
 import { type ReactNode } from "react"
 
