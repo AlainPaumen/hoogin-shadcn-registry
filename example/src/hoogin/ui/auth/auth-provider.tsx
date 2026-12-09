@@ -1,3 +1,4 @@
+// @hoogin/auth-provider — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import * as React from "react"
 import { FetchError, initClient } from "trailbase"
 import type { Client, Tokens, User } from "trailbase"

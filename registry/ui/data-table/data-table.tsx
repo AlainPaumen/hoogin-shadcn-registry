@@ -1,3 +1,4 @@
+// @hoogin/data-table — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 "use client"
 
 import { useMemo, useState } from "react"

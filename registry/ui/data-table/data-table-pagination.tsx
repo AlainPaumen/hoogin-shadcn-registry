@@ -1,3 +1,4 @@
+// @hoogin/data-table — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 "use client"
 
 import type { ReactTable, RowData } from "@tanstack/react-table"

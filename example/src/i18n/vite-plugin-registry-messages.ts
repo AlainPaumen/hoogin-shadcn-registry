@@ -1,3 +1,4 @@
+// @hoogin/i18n — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import fs from "node:fs"
 import path from "node:path"
 import type { Plugin } from "vite"

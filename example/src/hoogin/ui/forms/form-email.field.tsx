@@ -1,3 +1,4 @@
+// @hoogin/form-fields — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import { Mail as EmailIcon, type LucideIcon } from "lucide-react"
 
 import {

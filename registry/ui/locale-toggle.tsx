@@ -1,3 +1,4 @@
+// @hoogin/locale-toggle — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import { LanguagesIcon } from "lucide-react"
 
 import { Button } from "@/components/ui/button"

@@ -1,3 +1,4 @@
+// @hoogin/form-fields — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 // Chrome/Chromium paint autofill with background-color !important (it cannot
 // be overridden) — cover it with an opaque inset box-shadow and freeze the
 // background change with a huge transition. This is the only known override.

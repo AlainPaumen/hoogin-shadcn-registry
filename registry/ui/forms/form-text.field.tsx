@@ -1,3 +1,4 @@
+// @hoogin/form-fields — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import { Input } from "@/components/ui/input"
 import { cn } from "@/lib/utils"
 import {

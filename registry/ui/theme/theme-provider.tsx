@@ -1,3 +1,4 @@
+// @hoogin/theme-provider — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import * as React from "react"
 
 type Theme = "dark" | "light" | "system"

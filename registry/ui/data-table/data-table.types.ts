@@ -1,3 +1,4 @@
+// @hoogin/data-table — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import type { ColumnDef, RowData } from "@tanstack/react-table"
 import type { DataTableFeatures } from "@/hoogin/ui/data-table/data-table-features"
 

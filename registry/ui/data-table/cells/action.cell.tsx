@@ -1,3 +1,4 @@
+// @hoogin/data-table-cells — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import { MoreHorizontalIcon, EyeIcon, PencilIcon, Trash2Icon } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {

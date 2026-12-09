@@ -1,3 +1,4 @@
+// @hoogin/data-table-view-options — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import { type Column, type ReactTable, type RowData } from '@tanstack/react-table'
 import { SlidersHorizontal } from 'lucide-react'
 import { Button } from '@/components/ui/button'

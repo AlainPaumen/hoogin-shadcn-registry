@@ -1,3 +1,4 @@
+// @hoogin/theme-toggle — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 import { useEffect } from "react"
 import { MoonIcon, SunIcon } from "lucide-react"
 

@@ -1,3 +1,4 @@
+// @hoogin/sidebar-layout — do not edit; to change it, fork it (see the shadcn-hoogin skill)
 "use client"
 
 import * as React from "react"
