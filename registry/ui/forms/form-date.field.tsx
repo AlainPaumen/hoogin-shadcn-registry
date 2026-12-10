@@ -3,7 +3,7 @@
 
 import { useState } from "react"
 import { format } from "date-fns"
-import { enUS, nl } from "date-fns/locale"
+import type { Locale } from "date-fns"
 import { Calendar as CalendarIcon } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
@@ -15,15 +15,11 @@ import {
 } from "@/components/ui/popover"
 import { cn } from "@/lib/utils"
 import { m } from "@/paraglide/messages.js"
-import { getLocale } from "@/paraglide/runtime.js"
 import {
   FormField,
   type FormFieldProps,
   type KeysOfType,
 } from "@/hoogin/ui/forms/form.field"
-
-// ponytail: one line per locale — extract a map when a third locale lands.
-const dayPickerLocale = getLocale() === "nl" ? nl : enUS
 
 function parseDateValue(value: string): Date | undefined {
   const [year, month, day] = value.split("-").map(Number)
@@ -46,11 +42,13 @@ export function FormDateField<
   placeholder = m.formDate_placeholder(),
   showMonthYearDropdowns = false,
   className,
+  dayPickerLocale,
 }: Omit<FormFieldProps<TFormData, TName>, "children"> & {
   disabled?: boolean
   dateFormat?: string
   placeholder?: string
   showMonthYearDropdowns?: boolean
+  dayPickerLocale?: Locale
 }) {
   const [open, setOpen] = useState(false)
 
