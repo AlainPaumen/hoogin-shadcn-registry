@@ -9,9 +9,9 @@ import {
   DropdownMenuRadioItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
-import { getLocale, locales as availableLocales, setLocale, type Locale } from "@/paraglide/runtime.js"
+import { getLocale, setLocale, type Locale } from "@/paraglide/runtime.js"
 
-const DEFAULT_LOCALES: Locale[] = [...availableLocales]
+const DEFAULT_LOCALES: Locale[] = ["en", "nl"]
 
 export function LocaleToggle({
   locales = DEFAULT_LOCALES,
